@@ -27,8 +27,8 @@ About</h1>
 
 <p className=" font-sans font-normal text-left md:text-lg md:font-semibold sm:overflow-x-hidden">Hey, I’m Parth aka Rishi
 
-I’m an undergraduate student and a front-end developer constantly leveling up by building projects and learning new stuff every day. I’m super into exploring new technologies and keeping up with what’s next in tech.
-Right now,I’ve wrapped up my front-end journey (HTML, CSS, JavaScript, React, Tailwind) and I’m diving into back-end + databases. At the same time, I’m sharpening my problem-solving skills through Data Structures & Algorithms in C++.
+I’m a Full Stack developer Working in a Delhi Based Startup. I’m super into exploring new technologies and keeping up with what’s next in tech.
+Right now,I’ve wrapped up on Full stack development and I’m diving into advanced backend and cloud technologies. At the same time, I’m sharpening my problem-solving skills through Data Structures & Algorithms in C++.
 </p>
 
 

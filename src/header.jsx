@@ -50,7 +50,7 @@ useEffect(() => {
     <div className="bg-white text-gray-900 text-sm font-medium px-3 py-1 rounded-lg shadow-lg whitespace-nowrap">
       Github
     </div>
-    <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-white"></div>
+    <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent"></div>
   </div>
 </div>
 </a>
@@ -69,7 +69,7 @@ useEffect(() => {
     <div className="bg-white text-gray-900 text-sm font-medium px-3 py-1 rounded-lg shadow-lg whitespace-nowrap">
       LinkedIn
     </div>
-    <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-white"></div>
+    <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent"></div>
   </div>
 </div>
 </a>
@@ -88,7 +88,7 @@ useEffect(() => {
     <div className="bg-white text-gray-900 text-sm font-medium px-3 py-1 rounded-lg shadow-lg whitespace-nowrap">
       Twitter
     </div>
-    <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-white"></div>
+    <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent"></div>
   </div>
 </div>
 

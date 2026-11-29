@@ -12,6 +12,13 @@ import { FaGithub } from "react-icons/fa";
 import { RiTailwindCssFill } from "react-icons/ri";
 import { PiFramerLogoFill } from "react-icons/pi";
 import { TbBrandRedux } from "react-icons/tb";
+import { DiRedis } from "react-icons/di";
+import { SiExpress } from "react-icons/si";
+import { RiNodejsLine } from "react-icons/ri";
+import { BiLogoPostgresql } from "react-icons/bi";
+import { TbBrandSocketIo } from "react-icons/tb";
+import { SiRedbull } from "react-icons/si";
+
 
 
 
@@ -27,7 +34,7 @@ About</h1>
 
 <p className=" font-sans font-normal text-left md:text-lg md:font-semibold sm:overflow-x-hidden">Hey, I’m Parth aka Rishi
 
-I’m a Full Stack developer Working in a Delhi Based Startup. I’m super into exploring new technologies and keeping up with what’s next in tech.
+I’m a Full Stack developer Working at a Delhi Based Startup. I’m super into exploring new technologies and keeping up with what’s next in tech.
 Right now,I’ve wrapped up on Full stack development and I’m diving into advanced backend and cloud technologies. At the same time, I’m sharpening my problem-solving skills through Data Structures & Algorithms in C++.
 </p>
 
@@ -49,11 +56,11 @@ Twitter </a></span>
     <LinkedInIcon fontSize="sm"/>LinkedIn </a></span>
 <h1 className="text-base md:text-xl font-bold">Hire me</h1>
 
-<p className="font-sans md:text-lg font-semibold overflow-x-hidden">I’m open for internships, full-time roles,
+<p className="font-sans md:text-lg font-semibold overflow-x-hidden">I’m open for New Opportunities,
      and freelance projects. If you need someone driven,
      creative, and ready to dive in, I’m here to turn
       your ideas into reality</p>
-      <a href=".\Parth cvvv.pdf" className=" mt-4 border inline-block p-1 rounded hover:bg-gray-700 text-gray-200"><DownloadIcon/>Download resume</a>
+      <a href=".\001_Parth_Resume.pdf" className=" mt-4 border inline-block p-1 rounded hover:bg-gray-700 text-gray-200"><DownloadIcon/>Download resume</a>
 <a href="mailto:Parthkarir0@gmail.com" className=" m-4 border inline-block p-1 rounded hover:bg-gray-700 text-gray-200">
   <WorkIcon /> Hire me
 </a>
@@ -66,7 +73,12 @@ Twitter </a></span>
 <span className="border inline-flex p-1 rounded bg-gray-900"><FaCss3Alt className="text-2xl"/>Css</span>
 <span className="border inline-flex p-1 rounded bg-gray-900"><DiJavascript className="text-2xl"/>Javascript</span>
 <span className="border inline-flex p-1 rounded bg-gray-900"><FaReact className="text-2xl"/>React</span>
-<span className="border inline-flex p-1 rounded bg-gray-900"><TbBrandRedux className="text-2xl"/>Redux</span>
+<span className="border inline-flex p-1 rounded bg-gray-900"><RiNodejsLine className="text-2xl"/>Node js</span>
+ <span className="border inline-flex p-1 rounded bg-gray-900"><SiExpress className="text-2xl"/>Express js</span>
+ <span className="border inline-flex p-1 rounded bg-gray-900"><DiRedis className="text-2xl"/>Redis</span>
+ <span className="border inline-flex p-1 rounded bg-gray-900"><BiLogoPostgresql className="text-2xl"/>Postgres Sql</span>
+ <span className="border inline-flex p-1 rounded bg-gray-900"><TbBrandSocketIo className="text-2xl"/>Socket.io</span>
+ <span className="border inline-flex p-1 rounded bg-gray-900"><SiRedbull className="text-2xl"/>Bull MQ</span>
 <span className="border inline-flex p-1 rounded bg-gray-900"><FaGitAlt className="text-2xl"/>Git</span>
 <span className="border inline-flex p-1 rounded bg-gray-900"><FaGithub className="text-2xl"/>Github</span>
 <span className="border inline-flex p-1 rounded bg-gray-900"><RiTailwindCssFill className="text-2xl"/>Tailwind</span>

@@ -35,7 +35,7 @@ useEffect(() => {
   Available
 </motion.div>
     </div>
-<p className="text-base ml-2 font-semibold">Frontend Developer</p>
+<p className="text-base ml-2 font-semibold">Full Stack Developer</p>
 
 
 
